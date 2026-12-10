@@ -1,0 +1,333 @@
+[
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [
+      "forward-semantic-or-unclassified",
+      "generation-or-special-token"
+    ],
+    "config_relation": "forward-semantics-differ",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "Qwen/Qwen2.5-0.5B → Qwen/Qwen2.5-0.5B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/qwen25-0.5b-base-instruct-5070.html",
+    "revisions": {
+      "a": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "b": "7ae557604adf67be50417f59c2c2f167def9a775"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 4060",
+    "config_difference_classes": [
+      "forward-semantic-or-unclassified",
+      "generation-or-special-token"
+    ],
+    "config_relation": "forward-semantics-differ",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "Qwen/Qwen2.5-0.5B → Qwen/Qwen2.5-0.5B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/qwen25-0.5b-base-instruct-4060.html",
+    "revisions": {
+      "a": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "b": "7ae557604adf67be50417f59c2c2f167def9a775"
+    },
+    "runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [
+      "forward-semantic-or-unclassified",
+      "generation-or-special-token"
+    ],
+    "config_relation": "forward-semantics-differ",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "Qwen/Qwen2.5-1.5B → Qwen/Qwen2.5-1.5B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/qwen25-1.5b-base-instruct-5070.html",
+    "revisions": {
+      "a": "8faed761d45a263340a0528343f099c05c9a4323",
+      "b": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 4060",
+    "config_difference_classes": [
+      "forward-semantic-or-unclassified",
+      "generation-or-special-token"
+    ],
+    "config_relation": "forward-semantics-differ",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "Qwen/Qwen2.5-1.5B → Qwen/Qwen2.5-1.5B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/qwen25-1.5b-base-instruct-4060.html",
+    "revisions": {
+      "a": "8faed761d45a263340a0528343f099c05c9a4323",
+      "b": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [
+      "generation-or-special-token"
+    ],
+    "config_relation": "non-forward-config-differs",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "HuggingFaceTB/SmolLM2-1.7B → HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/smollm2-1.7b-base-instruct-5070.html",
+    "revisions": {
+      "a": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+      "b": "31b70e2e869a7173562077fd711b654946d38674"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 4060",
+    "config_difference_classes": [
+      "generation-or-special-token"
+    ],
+    "config_relation": "non-forward-config-differs",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "HuggingFaceTB/SmolLM2-1.7B → HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/smollm2-1.7b-base-instruct-4060.html",
+    "revisions": {
+      "a": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+      "b": "31b70e2e869a7173562077fd711b654946d38674"
+    },
+    "runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T → TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/tinyllama-1.1b-base-chat-5070.html",
+    "revisions": {
+      "a": "59f6f375b26bde864a6ca194a9a3044570490064",
+      "b": "fe8a4ea1ffedaf415f4da2f062534de366a451e6"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 4060",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_status": "left-censored",
+    "output_text_change_observed": "withheld",
+    "output_text_status": "withheld",
+    "pair": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T → TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/tinyllama-1.1b-base-chat-4060.html",
+    "revisions": {
+      "a": "59f6f375b26bde864a6ca194a9a3044570490064",
+      "b": "fe8a4ea1ffedaf415f4da2f062534de366a451e6"
+    },
+    "runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "numeric_precision_note": "numeric precision (torch_dtype) differs; recorded in the artifact identity",
+    "onset_status": "left-censored",
+    "output_text_change_observed": true,
+    "output_text_status": "compared-differs",
+    "pair": "Qwen/Qwen2.5-0.5B-Instruct → KingNish/Qwen2.5-0.5b-Test-ft",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/qwen25-0.5b-instruct-kingnish-ft-5070.html",
+    "reproduced_on_card_class": "RTX 4060",
+    "reproduced_on_categorical_agreement": true,
+    "reproduced_on_runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    },
+    "revisions": {
+      "a": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "b": "7917c64eeab34cdccf41b37a1924cbb8dc82c59f"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "numeric_precision_note": "numeric precision (torch_dtype) differs; recorded in the artifact identity",
+    "onset_status": "left-censored",
+    "output_text_change_observed": true,
+    "output_text_status": "compared-differs",
+    "pair": "HuggingFaceTB/SmolLM2-1.7B-Instruct → motexture/SmolLCoder-1.7B-Instruct",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/smollm2-1.7b-instruct-smollcoder-5070.html",
+    "reproduced_on_card_class": "RTX 4060",
+    "reproduced_on_categorical_agreement": true,
+    "reproduced_on_runtime": {
+      "torch": "2.9.1+cu128",
+      "transformers": "5.5.4"
+    },
+    "revisions": {
+      "a": "1dfd32118ef11b4998e591ed60f2a0e978e15411",
+      "b": "d9b7eb7b380d16a5cca4e2a57e6630417d2755a4"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_decoder_block": 12,
+    "onset_status": "observed",
+    "output_text_change_observed": true,
+    "output_text_status": "compared-differs",
+    "pair": "Qwen/Qwen2.5-0.5B-Instruct → tetracta/qwen2.5-0.5b-instruct-lora-blocks-11-14",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/FT-M.public.k31.html",
+    "revision_kinds": {
+      "a": "Hugging Face commit",
+      "b": "local checkpoint SHA-256; not an uploaded repository revision"
+    },
+    "revisions": {
+      "a": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "b": "3bef74e68554e4f8709cd20faec5c586c4e7dbb9da07eeb0bf4e1eda79c226c6"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_decoder_block": 6,
+    "onset_status": "observed",
+    "output_text_change_observed": true,
+    "output_text_status": "compared-differs",
+    "pair": "Qwen/Qwen2.5-0.5B-Instruct → tetracta/qwen2.5-0.5b-instruct-lora-blocks-5-8",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/FT-E.public.k31.html",
+    "revision_kinds": {
+      "a": "Hugging Face commit",
+      "b": "local checkpoint SHA-256; not an uploaded repository revision"
+    },
+    "revisions": {
+      "a": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "b": "b3100da75e1fc7bbc989b25760ef8e8d9d8174eb8e6987762dc69900c7d4fc8b"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  },
+  {
+    "card": "RTX 5070 Ti",
+    "config_difference_classes": [],
+    "config_relation": "identical",
+    "configuration_comparison_scope": "Configuration comparison is limited to the compared fields. Numeric-precision fields are not compared here; any file difference is recorded in the artifact identity.",
+    "contributing_probes": 24,
+    "difference_observed": true,
+    "onset_decoder_block": 19,
+    "onset_status": "observed",
+    "output_text_change_observed": true,
+    "output_text_status": "compared-differs",
+    "pair": "Qwen/Qwen2.5-0.5B-Instruct → tetracta/qwen2.5-0.5b-instruct-lora-blocks-18-21",
+    "pair_relation": "combined-artifact-change",
+    "report": "reports/FT-L.public.k31.html",
+    "revision_kinds": {
+      "a": "Hugging Face commit",
+      "b": "local checkpoint SHA-256; not an uploaded repository revision"
+    },
+    "revisions": {
+      "a": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "b": "8cc3c44c6b4523a01d1aeacfccef48f7d240b0110f5aa30fd8063ba8e1be52b1"
+    },
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.10.1"
+    }
+  }
+]

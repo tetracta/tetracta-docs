@@ -1,0 +1,10 @@
+{
+ "int8": {
+  "vanilla": 0.9549,
+  "rational": 0.9561
+ },
+ "int4": {
+  "vanilla": 16.2278,
+  "rational": 16.2513
+ }
+}

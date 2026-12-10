@@ -1,0 +1,7 @@
+# Tetracta VAN-1B — minimal runtime
+torch>=2.1
+safetensors>=0.4
+sentencepiece>=0.1.99
+
+# optional: only needed for the web_search tool in tools.py
+ddgs>=0.9

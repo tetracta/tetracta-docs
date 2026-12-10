@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What our published count does not do &middot; Tetracta Model X-Ray &middot; 22 September 2026</title>
+<style>
+:root{color-scheme:light}body{margin:0;background:#f6f7f9;color:#14181f;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}h1{font-size:1.9rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 .4rem}h2{font-size:1.2rem;margin:2rem 0 .6rem}
+p{margin:.7rem 0}.meta{color:#5b6573;font-size:.92rem}.table-scroll{overflow:auto;border:1px solid #d8dde5;border-radius:12px;background:#fff;margin:1rem 0}
+table{border-collapse:collapse;width:100%;min-width:520px}th,td{padding:8px 12px;border-bottom:1px solid #e6eaf0;text-align:left;vertical-align:top;font-size:.94rem}th{background:#eef1f5;font-weight:650}
+a{color:#0b5fa5}.top{font-size:.85rem;color:#5b6573;margin-bottom:1.4rem}
+</style></head><body><main>
+<p class="top"><a href="../index.html">&larr; Report examples</a> &middot; Tetracta Model X-Ray &middot; note published 22 September 2026 (Europe/Istanbul)</p>
+<h1>What our published count does not do</h1>
+<p class="meta">22 September 2026 (Europe/Istanbul) · Tetracta Model X-Ray · instrument VG1, measurement contract mv-1.4, report schema rs-1.7</p>
+<p>Our reports publish a count: at how many evaluated positions a difference was observed. This note is about what that count has failed to do. Nothing here is new evidence; it is our own published record, assembled in one place because no page of ours has put it together before and because the assembly is unflattering.</p>
+<p>First, what the count is counted over. The evaluated set does not cover the whole network: the embedding output and the outputs of blocks 1 to 3 are not evaluated, so a count of "25 of 25" means 25 of the 25 positions that were looked at, not 25 of everything. "Not evaluated" is not "no difference". Describing that boundary as a measured floor was an error we corrected publicly on 12 September 2026.</p>
+<h2>1. Outside three small controlled fine-tunes of our own, the count has taken two values: zero, or all of them</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Report</th><th>A → B</th><th>Count</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>SmolLM2-135M → SmolLM2-135M-Instruct (retained sample; measurement time unavailable in that record)</td><td>27 of 27</td></tr>
+<tr><td>02</td><td>Qwen2.5-7B → in-memory 8-bit simulation (retained sample)</td><td>25 of 25</td></tr>
+<tr><td>04</td><td>Llama-3.3-70B-Instruct → in-memory 8-bit simulation (retained sample; the 70B class is not in the free beta)</td><td>77 of 77</td></tr>
+<tr><td>05</td><td>Qwen2.5-7B → itself (same-artifact control)</td><td><strong>0 of 25</strong></td></tr>
+<tr><td>06</td><td>Qwen2.5-7B → itself (weight-summary control)</td><td><strong>0 of 25</strong></td></tr>
+<tr><td>07</td><td>SmolLM2-360M → SmolLM2-360M-Instruct</td><td>29 of 29</td></tr>
+<tr><td>08</td><td>Qwen2.5-1.5B → Qwen2.5-Coder-1.5B-Instruct</td><td>25 of 25</td></tr>
+<tr><td>09</td><td>Qwen2.5-1.5B → Qwen2.5-Math-1.5B-Instruct</td><td>25 of 25</td></tr>
+<tr><td>10</td><td>Qwen2.5-7B-Instruct → partial INT8 simulation</td><td>25 of 25</td></tr>
+<tr><td>11</td><td>Qwen2.5-7B → partial INT8 simulation</td><td>25 of 25</td></tr>
+<tr><td>12</td><td>Mistral-7B-Instruct-v0.3 → partial INT8 simulation</td><td>29 of 29</td></tr>
+<tr><td>13</td><td>Qwen3-4B-Base → Qwen3-4B</td><td>33 of 33</td></tr>
+</tbody></table></div>
+<p>The twin study of 12 September adds ten more of the same shape: four comparisons at <strong>0 of 21</strong>, six at <strong>21 of 21</strong>.</p>
+<p>That is every count the current report code has published: each one is at its maximum or at zero, and none sits in between. Every zero is a control — an artifact compared with itself, or a repeat of the same checkpoint. Every comparison of two genuinely different artifacts, across SmolLM2, Qwen2.5, Qwen3, Mistral and Llama-3.3-70B-Instruct, two scan types, and overall relative weight changes that differ by orders of magnitude, has come back at the maximum.</p>
+<p>So the count does separate one thing, and it is the thing a control is for: same artifact from different artifact. What it has not done, on any comparison of two separately published checkpoints or on any simulation, is distinguish one difference from another. Where two scans are both at the maximum, the count does not order them, and we have published no response measure that would. The weight tables can: they order two scans by how far the weights moved, which is a different thing (see the correction of 23 September below).</p>
+<p>For the quantization simulations this is the expected shape and our scope page says so: a simulation perturbs every quantizable weight tensor. For the checkpoint comparisons we did not state an expectation in advance, and the count cannot tell the two cases apart.</p>
+<p>The exception is older, smaller and ours. In three controlled fine-tune pairs in our 7 September archive, changes we introduced ourselves at places we chose, the difference begins further into the network: at the output of block 12, 6 and 19 of 24. Their depth maps therefore show evaluated positions with no difference observed before that point, and the count over the 21 evaluated positions is <strong>13</strong>, <strong>19</strong> and <strong>6</strong>. Those are the only intermediate counts we have published. On every comparison of two independently published checkpoints we have run, the difference is already present at the earliest evaluated position, so no starting point can be reported and the count sits at its maximum.</p>
+<p><em>Correction, 22 September 2026, later the same evening.</em> An earlier version of this note said we had never published an intermediate count. We had read the line "13 of 13 evaluable positions from there onward differ" on those archive pages as the count; it counts only from the point where the difference begins, and the depth maps on the same pages show the positions before it. The statement was wrong and has been replaced by the paragraph above.</p>
+<p><em>Correction, 23 September 2026.</em> This note said that where two scans are both at the maximum we had published nothing finer that would order them. For distance in the weights that was wrong. Dipankar Sarkar set the weight tables of reports 12 and 14 side by side: base-to-instruct moves more weight than the partial INT8 simulation in all 32 blocks, by 1.55 to 2.17 times, and 0.4330% against 0.2098% overall. What we have not published is a response measure that orders them. The scope page's reading guide now also says to read the relative and absolute weight columns together, because the reference norm grows down the stack.</p>
+<h2>2. What the controls do and do not establish</h2>
+<p>The A/A null control: 16 of 16 comparisons of identical artifact pairs — four models between 0.5B and 1.7B, on two card classes — reported 0 observed differences and 0 output-text changes. The exact two-sided 95% Clopper–Pearson interval for observed differences is 0 to 20.59%. The design and decision rule were frozen before any result was seen, the rate describes the tested matrix and not a population error rate, and those 16 comparisons are not 16 independent same-board repeat tests.</p>
+<p>Read it in one direction only. It bounds how often identical pairs were reported as different in that matrix. It says nothing about differences that go unreported: the smallest change this instrument would miss is unmeasured, and no control we have published bounds it.</p>
+<h2>3. The negative result we have not resolved</h2>
+<p>In 3 controlled micro-fine-tune pairs within a single model family, every difference the instrument reported was also visible in the model's output text. We have not yet produced a case where the instrument reports a difference that a plain before/after comparison of generated text would have missed. Until we do, we make no claim that it can, and anyone deciding whether this is worth their time should weigh that sentence heavily.</p>
+<h2>4. The open question, answered</h2>
+<p>A reviewer asked us publicly whether the statistic we now report separates the two arms of a Mistral comparison or leaves them tied. It is not offered as a replacement for anything we withdrew; the withdrawn location and severity numerics stay withdrawn, and this count is a different and narrower field. The count does not separate them: it is at its maximum on both arms. The weight tables of the same two reports do separate them, by how far the weights moved; that is weight distance, not a response measure. On the simulation arm the report states it as a line, 29 of 29. On the base-to-instruct arm — produced outside the customer path — the report prints no summary line of that kind; what it carries is the per-block record, and the 29 of 29 we have quoted for that pair is counted from that record rather than read off a summary. The same page separately prints "24 probes evaluated", which it labels the size of the evaluated set at its reporting depth and states is not a count of what differed; it should not be read against the 29. Either way the answer to the question as asked is that this count does not resolve it, and that is the same limitation as section 1, on the pair the question was about.</p>
+<h2>5. What broke this week, with dates</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Dated</th><th>Defect</th><th>What it means for you</th></tr></thead>
+<tbody>
+<tr><td>22 Sep 2026</td><td>A pair of two 7B-class checkpoints is accepted by the submission form and then fails inside the worker sandbox. Under investigation.</td><td>Please do not submit one until this row is removed. A job that fails this way is recorded as failed and the scan it reserved is returned automatically; if your account ever shows otherwise, tell us and we will correct it by hand.</td></tr>
+<tr><td>22 Sep 2026</td><td>SmolLM3-3B-Base and SmolLM3-3B are on the register, but the current release does not support their tokenizer contract. Submissions fail.</td><td>Same as above: the submission fails and the scan is returned.</td></tr>
+<tr><td>22 Sep 2026</td><td>Three measurement notes we posted that day misstated the free allowance: two said two distinct source models per month instead of five, and all three described what one comparison costs against that allowance incorrectly. One comparison uses one of the five, because the allowance counts the source repository of a job.</td><td>A correction is posted in each of those threads, and in the two mirrors on this Space.</td></tr>
+</tbody></table></div>
+<h2>6. What our own catalog is, exactly</h2>
+<p>Reports 01 to 13 are rendered by the current customer-report code (report schema rs-1.7, presentation rp-1.3). Report 14 runs the same instrument release and prints the same rs-1.7 and mv-1.4 versions, but not that presentation, which is why it looks different. Reports 07 to 13 were produced by the live service and each links its own operational receipt — a Tetracta trusted-worker operational record, not third-party or hardware-backed proof. Reports 01 to 06 are unsigned public copies of retained measurements; each keeps whatever its own record carries, and report 01 carries no measurement time at all.</p>
+<p>Report 14 is none of those. It is a research run produced on 22 September outside the customer path, because the customer path failed for that pair on that day. It has no operational receipt, and although it runs the same instrument release it is rendered by an older standalone template, which carries no depth view and prints no summary line of the "N of N evaluated positions" kind. What it does publish is the per-block record; the 29 of 29 we have quoted for that pair is counted from it, position by position, rather than read off a summary line.</p>
+<h2>So what is the report for</h2>
+<p>A fair question after the sections above, and it deserves a direct answer rather than a sentence about our roadmap.</p>
+<p>What a report gives you today is a dated, versioned record of two named artifacts at pinned revisions: which parameter groups moved and by how much relative to the reference, whether a response difference was observed at the positions that were evaluated, whether the generated text differs under an exact comparison, and an explicit list of what was not measured. Keep it beside the checkpoint you scanned and your own task results, so that when a task score moves later there is a record of what changed rather than a recollection.</p>
+<p>What it does not give you is an ordering. If you need to know which of two changes matters more, this count will not tell you, and we would rather you heard that from us than discovered it after relying on it.</p>
+<h2>Why we are publishing this</h2>
+<p>Because the alternative is that someone else assembles this table for us, and they would be right to. If you can show the count doing something this note says it does not do, that is a correction we want and we will publish it with a date.</p>
+<p>Scope and limits: <a href="https://www.tetracta.ai/model-xray/scope/">https://www.tetracta.ai/model-xray/scope/</a> · Correction record: <a href="https://www.tetracta.ai/model-xray/correction/">https://www.tetracta.ai/model-xray/correction/</a></p>
+<p>— Tetracta</p>
+<p>---</p>
+</main></body></html>

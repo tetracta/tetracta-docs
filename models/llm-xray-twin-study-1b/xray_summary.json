@@ -1,0 +1,84 @@
+{
+ "instrument": "Tetracta Model X-Ray (LLM Tomography) — controlled-perturbation propagation scan",
+ "note": "Summary statistics only. Raw perturbation-propagation curves are withheld (same policy as the product's customer reports).",
+ "portraits": {
+  "vanilla": {
+   "step10k": {
+    "odak_PR": 0.05239,
+    "anizotropi": 0.0553,
+    "kalici_iz": 0.95403
+   },
+   "step20k": {
+    "odak_PR": 0.05293,
+    "anizotropi": 0.07321,
+    "kalici_iz": 0.95524
+   },
+   "step30k": {
+    "odak_PR": 0.05496,
+    "anizotropi": 0.11589,
+    "kalici_iz": 0.98173
+   }
+  },
+  "rational": {
+   "step10k": {
+    "odak_PR": 0.05859,
+    "anizotropi": 0.06363,
+    "kalici_iz": 0.9077
+   },
+   "step20k": {
+    "odak_PR": 0.05432,
+    "anizotropi": 0.06435,
+    "kalici_iz": 0.90624
+   },
+   "step30k": {
+    "odak_PR": 0.0585,
+    "anizotropi": 0.04773,
+    "kalici_iz": 0.93129
+   }
+  }
+ },
+ "int8_quant_damage": {
+  "vanilla": {
+   "mean_internal_deviation": 0.0001049371827061155,
+   "max_internal_deviation": 0.0003605281791741228,
+   "behaviour_changed_prompts": "0/6",
+   "risk_band": "LOW",
+   "induced_weight_error_pct": 0.9549
+  },
+  "rational": {
+   "mean_internal_deviation": 2.3950601905761733e-05,
+   "max_internal_deviation": 0.00011043678352420794,
+   "behaviour_changed_prompts": "0/6",
+   "risk_band": "LOW",
+   "induced_weight_error_pct": 0.9561
+  }
+ },
+ "int4_quant_damage": {
+  "vanilla": {
+   "mean_internal_deviation": 0.00023234893490942863,
+   "max_internal_deviation": 0.0005384790414869453,
+   "behaviour_changed_prompts": "4/6",
+   "risk_band": "MEDIUM",
+   "induced_weight_error_pct": 16.2278
+  },
+  "rational": {
+   "mean_internal_deviation": 0.00017662279512954966,
+   "max_internal_deviation": 0.0005911862383419205,
+   "behaviour_changed_prompts": "6/6",
+   "risk_band": "MEDIUM",
+   "induced_weight_error_pct": 16.2513
+  }
+ },
+ "cross_arch_scan": {
+  "mean_internal_deviation": 0.0003229068567460186,
+  "depth_affected": 0.84,
+  "behaviour_changed_prompts": "6/6",
+  "probes": 378
+ },
+ "renaming": {
+  "odak_PR": "focus (participation-ratio proxy)",
+  "anizotropi": "anisotropy",
+  "kalici_iz": "residual trace @10 layers after strike"
+ },
+ "_weight_error_note": "induced_weight_error_pct is the mean relative weight error from the same per-row RTN used for the scan (reproduce_weight_error.py). The two arms are damaged equally (rational marginally more), so the internal-deviation gap is dynamic absorption, not unequal damage."
+}

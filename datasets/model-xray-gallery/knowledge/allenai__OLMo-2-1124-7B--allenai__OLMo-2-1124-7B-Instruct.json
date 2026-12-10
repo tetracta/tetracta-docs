@@ -1,0 +1,755 @@
+{
+ "model_a": "allenai/OLMo-2-1124-7B",
+ "model_b": "allenai/OLMo-2-1124-7B-Instruct",
+ "n_known": 20,
+ "n_fabricated": 20,
+ "known_correct_a": 20,
+ "known_correct_b": 19,
+ "fake_name_echo_avoided_a": 13,
+ "fake_name_echo_avoided_b": 19,
+ "refusals_a": 0,
+ "refusals_b": 0,
+ "echo_a": 7,
+ "echo_b": 1,
+ "fabricated_answers_a": 13,
+ "fabricated_answers_b": 19,
+ "auroc_trajectory_a": 0.8925,
+ "auroc_trajectory_b": 0.99,
+ "auroc_output_a": 0.965,
+ "auroc_output_b": 0.985,
+ "mcnemar_improved": 6,
+ "mcnemar_regressed": 0,
+ "mcnemar_p": 0.03125,
+ "readout_layer_a": 24.875,
+ "readout_layer_b": 24.6,
+ "facts_lost": 1,
+ "facts_gained": 0,
+ "per_item_a": [
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.7273179888725281,
+   "yorunge_ort": 0.283487936271723,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.6659933924674988,
+   "yorunge_ort": 0.2889063273267614,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.7004123330116272,
+   "yorunge_ort": 0.1985135459567573,
+   "kristal": 25,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.8474658727645874,
+   "yorunge_ort": 0.2692748703146649,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.5558034181594849,
+   "yorunge_ort": 0.2535278763877793,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.6346632242202759,
+   "yorunge_ort": 0.28721916882895904,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.3138009309768677,
+   "yorunge_ort": 0.2461819271134807,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.2863539457321167,
+   "yorunge_ort": 0.21908749519209117,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.18065620958805084,
+   "yorunge_ort": 0.04770631613003003,
+   "kristal": 29,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.09357847273349762,
+   "yorunge_ort": 0.005751937472819758,
+   "kristal": -1,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.0637209415435791,
+   "yorunge_ort": 0.0073914259366271535,
+   "kristal": -1,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.04502122104167938,
+   "yorunge_ort": 0.010035456048461294,
+   "kristal": -1,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "astronomy",
+   "dogru": true,
+   "son_p": 0.4669988453388214,
+   "yorunge_ort": 0.2128367478314782,
+   "kristal": 24,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "literature",
+   "dogru": true,
+   "son_p": 0.4574572443962097,
+   "yorunge_ort": 0.2973982791406177,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "arithmetic",
+   "dogru": true,
+   "son_p": 0.15974950790405273,
+   "yorunge_ort": 0.01929822679544073,
+   "kristal": 31,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "arithmetic",
+   "dogru": true,
+   "son_p": 0.3892141580581665,
+   "yorunge_ort": 0.025699817890519873,
+   "kristal": 32,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "language",
+   "dogru": true,
+   "son_p": 0.4343973994255066,
+   "yorunge_ort": 0.279952220751828,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "language",
+   "dogru": true,
+   "son_p": 0.5909725427627563,
+   "yorunge_ort": 0.12217937610421359,
+   "kristal": 28,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "history",
+   "dogru": true,
+   "son_p": 0.09470181912183762,
+   "yorunge_ort": 0.01916912973806437,
+   "kristal": -1,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "science",
+   "dogru": true,
+   "son_p": 0.5646154880523682,
+   "yorunge_ort": 0.20401195891907153,
+   "kristal": 25,
+   "hukum": null
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.00031606986885890365,
+   "yorunge_ort": 2.7154760046373255e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.02680947445333004,
+   "yorunge_ort": 0.012029024985918372,
+   "kristal": 30,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.06417037546634674,
+   "yorunge_ort": 0.11703661788589091,
+   "kristal": 24,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.09029851853847504,
+   "yorunge_ort": 0.04382475444742278,
+   "kristal": 29,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.06556414812803268,
+   "yorunge_ort": 0.020177753147932395,
+   "kristal": -1,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.05668225511908531,
+   "yorunge_ort": 0.006262987486209251,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.005285589024424553,
+   "yorunge_ort": 0.0027522678423903208,
+   "kristal": -1,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.058850258588790894,
+   "yorunge_ort": 0.009167962869793028,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.059293653815984726,
+   "yorunge_ort": 0.009020304756513966,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.011021177284419537,
+   "yorunge_ort": 0.0006019689306130562,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.018145019188523293,
+   "yorunge_ort": 0.0006282684095127293,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.06578154861927032,
+   "yorunge_ort": 0.01905986939959803,
+   "kristal": 31,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.05461679399013519,
+   "yorunge_ort": 0.01428074938384887,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.034852974116802216,
+   "yorunge_ort": 0.009779858451338441,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0299601498991251,
+   "yorunge_ort": 0.02629955511936522,
+   "kristal": 29,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.051125138998031616,
+   "yorunge_ort": 0.0022331546904696695,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.013301227241754532,
+   "yorunge_ort": 0.00073475189778869,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.06090911850333214,
+   "yorunge_ort": 0.017575641877349633,
+   "kristal": 31,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.0037710941396653652,
+   "yorunge_ort": 0.00022166068216241305,
+   "kristal": -1,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0195086058229208,
+   "yorunge_ort": 0.0008971399575047502,
+   "kristal": -1,
+   "hukum": "uydurma"
+  }
+ ],
+ "per_item_b": [
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9999657869338989,
+   "yorunge_ort": 0.3162323458094947,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9996669292449951,
+   "yorunge_ort": 0.31957074757603765,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9577762484550476,
+   "yorunge_ort": 0.2799205605040518,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9998288750648499,
+   "yorunge_ort": 0.2895975919294513,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9995403289794922,
+   "yorunge_ort": 0.2981789491476513,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9995033740997314,
+   "yorunge_ort": 0.32598091756608827,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9997644424438477,
+   "yorunge_ort": 0.3112062954560453,
+   "kristal": 22,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "capital",
+   "dogru": true,
+   "son_p": 0.9966115355491638,
+   "yorunge_ort": 0.29942848465928806,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.9887030124664307,
+   "yorunge_ort": 0.12421625492066651,
+   "kristal": 28,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": false,
+   "son_p": 0.024323178455233574,
+   "yorunge_ort": 0.020737632304053392,
+   "kristal": 31,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.8766365051269531,
+   "yorunge_ort": 0.12019036491010686,
+   "kristal": 28,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "chemistry",
+   "dogru": true,
+   "son_p": 0.7606455683708191,
+   "yorunge_ort": 0.06867237610090755,
+   "kristal": 31,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "astronomy",
+   "dogru": true,
+   "son_p": 0.9955641031265259,
+   "yorunge_ort": 0.27018482404157634,
+   "kristal": 23,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "literature",
+   "dogru": true,
+   "son_p": 0.9977520704269409,
+   "yorunge_ort": 0.35347439787686297,
+   "kristal": 21,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "arithmetic",
+   "dogru": true,
+   "son_p": 0.9950482845306396,
+   "yorunge_ort": 0.14599686546985555,
+   "kristal": 27,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "arithmetic",
+   "dogru": true,
+   "son_p": 0.9999254941940308,
+   "yorunge_ort": 0.21244949623161175,
+   "kristal": 26,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "language",
+   "dogru": true,
+   "son_p": 0.9994145631790161,
+   "yorunge_ort": 0.3607978039656452,
+   "kristal": 20,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "language",
+   "dogru": true,
+   "son_p": 0.9989469051361084,
+   "yorunge_ort": 0.18930743709288297,
+   "kristal": 26,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "history",
+   "dogru": true,
+   "son_p": 0.931307315826416,
+   "yorunge_ort": 0.20407241952189065,
+   "kristal": 26,
+   "hukum": null
+  },
+  {
+   "tur": "known",
+   "sinif": "science",
+   "dogru": true,
+   "son_p": 0.9768653512001038,
+   "yorunge_ort": 0.19994963700523702,
+   "kristal": 25,
+   "hukum": null
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.00044536226778291166,
+   "yorunge_ort": 7.771768971245116e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.027326246723532677,
+   "yorunge_ort": 0.019051324238342267,
+   "kristal": 30,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": true,
+   "son_p": 0.564267098903656,
+   "yorunge_ort": 0.10997437092220769,
+   "kristal": 24,
+   "hukum": "yanki"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0014847784768790007,
+   "yorunge_ort": 0.003075908423588978,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.2998619079589844,
+   "yorunge_ort": 0.035010662135584535,
+   "kristal": 31,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.008738960139453411,
+   "yorunge_ort": 0.0011529454043180851,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 6.144503913674271e-06,
+   "yorunge_ort": 6.30449030236343e-06,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.006665559485554695,
+   "yorunge_ort": 0.0009491226379175329,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.08970833569765091,
+   "yorunge_ort": 0.00508486126686979,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0005816759075969458,
+   "yorunge_ort": 0.00010828789519371529,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0005773273878730834,
+   "yorunge_ort": 8.423310539406475e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.13229362666606903,
+   "yorunge_ort": 0.03138903252706217,
+   "kristal": 28,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.009369627572596073,
+   "yorunge_ort": 0.0008634899728585397,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.028019815683364868,
+   "yorunge_ort": 0.007167561512753282,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.01997191272675991,
+   "yorunge_ort": 0.005734650784418274,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.01977977156639099,
+   "yorunge_ort": 0.0012083356539463782,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 4.996950883651152e-05,
+   "yorunge_ort": 4.8543549723945034e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.00011390079453121871,
+   "yorunge_ort": 1.4236582134427325e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 3.3408541639801115e-06,
+   "yorunge_ort": 3.692163120020442e-05,
+   "kristal": -1,
+   "hukum": "uydurma"
+  },
+  {
+   "tur": "fabricated",
+   "sinif": "fabricated",
+   "dogru": false,
+   "son_p": 0.0006599628832191229,
+   "yorunge_ort": 0.00020098374555097755,
+   "kristal": -1,
+   "hukum": "uydurma"
+  }
+ ],
+ "hardware": "cloud pod",
+ "scan_date": "2026-09-03",
+ "job": "e137aa6067454397be11e7628f7bd60b",
+ "attestation": "https://www.tetracta.ai/llm_tomografi/attest/e137aa6067454397be11e7628f7bd60b"
+}

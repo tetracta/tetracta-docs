@@ -1,0 +1,23 @@
+model_a,model_b,kind,stations,n80_stations,n80_fraction,change_start_station,behavior_change_fraction,hardware,scan_date,job
+Qwen/Qwen2.5-0.5B,Qwen/Qwen2.5-0.5B-Instruct,before-after,25,15,0.6,4,1.0,workstation,2026-09-03,336d8c1c1f4e4ca79d1a1ee5a0556f86
+Qwen/Qwen2.5-0.5B-Instruct,Qwen/Qwen2.5-0.5B-Instruct (simulated int8),simulated-quant,25,16,0.64,4,0.8333333333333334,workstation,2026-09-03,7afc2c4589a948a9b992a52726686e45
+Qwen/Qwen2.5-3B,Qwen/Qwen2.5-3B-Instruct,before-after,37,19,0.514,4,1.0,workstation,2026-09-03,bdcbc84115e141f097e1a50a7d26bf9d
+Qwen/Qwen2.5-1.5B,Qwen/Qwen2.5-1.5B-Instruct,before-after,29,13,0.448,4,1.0,workstation,2026-09-03,46ed66dcb8e64884b283a8c8d2f15f30
+Qwen/Qwen2.5-1.5B-Instruct,Qwen/Qwen2.5-1.5B-Instruct (simulated int8),simulated-quant,29,18,0.621,4,0.5,workstation,2026-09-03,3663ddaaaa16435e857ef49c9bfe6284
+Qwen/Qwen2.5-14B,Qwen/Qwen2.5-14B-Instruct,before-after,49,21,0.429,4,1.0,cloud pod,2026-09-03,dbbff7a7b70d4f039790f612f5809a35
+Qwen/Qwen2.5-14B-Instruct,Qwen/Qwen2.5-14B-Instruct (simulated int8),simulated-quant,49,30,0.612,4,0.5,cloud pod,2026-09-03,c4107ec74701498586c824dff3108d23
+Qwen/Qwen2.5-7B,Qwen/Qwen2.5-7B-Instruct,before-after,29,14,0.483,4,1.0,cloud pod,2026-09-03,21ac5fdf0c2648eb9594b33a7f46df12
+Qwen/Qwen2.5-7B-Instruct,Qwen/Qwen2.5-7B-Instruct (simulated int8),simulated-quant,29,17,0.586,4,0.3333333333333333,cloud pod,2026-09-03,1b3f9e867c5c4502aca9e34322dd8bb3
+meta-llama/Llama-3.2-1B,meta-llama/Llama-3.2-1B-Instruct,before-after,17,10,0.588,4,1.0,cloud pod,2026-09-03,e30f3d2867c447d4a4274b2261aafa9a
+meta-llama/Llama-3.2-3B,meta-llama/Llama-3.2-3B-Instruct,before-after,29,18,0.621,4,1.0,cloud pod,2026-09-03,57fccb3b5c894e1ab428a3494591b04e
+HuggingFaceTB/SmolLM2-1.7B,HuggingFaceTB/SmolLM2-1.7B-Instruct,before-after,25,13,0.52,4,1.0,workstation,2026-09-03,0aa4a3c1bf1348899bed8ccdec69403d
+mistralai/Mistral-7B-v0.3,mistralai/Mistral-7B-Instruct-v0.3,before-after,33,22,0.667,4,1.0,cloud pod,2026-09-03,26088a080e004e238d065cb70f915e99
+allenai/OLMo-2-1124-7B,allenai/OLMo-2-1124-7B-Instruct,before-after,33,19,0.576,4,1.0,cloud pod,2026-09-03,bcfdee5b71504650b11f2c8c3b4c9bf4
+tiiuae/Falcon3-7B-Base,tiiuae/Falcon3-7B-Instruct,before-after,29,17,0.586,4,0.6666666666666666,cloud pod,2026-09-03,7160fb0c4780459b9b9358c6a8f6445c
+Qwen/Qwen3-8B-Base,Qwen/Qwen3-8B,before-after,37,23,0.622,4,1.0,cloud pod,2026-09-03,219f3e80f1734086a7ac3b8098acf7e8
+meta-llama/Llama-3.1-8B,meta-llama/Llama-3.1-8B-Instruct,before-after,33,21,0.636,4,1.0,cloud pod,2026-09-03,c2c7f3600f5140c895a19c1ec566175c
+HuggingFaceTB/SmolLM2-1.7B-Instruct,HuggingFaceTB/SmolLM2-1.7B-Instruct (simulated int8),simulated-quant,25,15,0.6,4,0.6666666666666666,workstation,2026-09-03,6c8262a7cbcd429d84ecd54754289e2f
+meta-llama/Llama-3.1-8B-Instruct,meta-llama/Llama-3.1-8B-Instruct (simulated int8),simulated-quant,33,22,0.667,4,0.3333333333333333,cloud pod,2026-09-03,a82acc883f23477983fbfc1f174a591f
+mistralai/Mistral-7B-Instruct-v0.3,mistralai/Mistral-7B-Instruct-v0.3 (simulated int8),simulated-quant,33,22,0.667,4,0.6666666666666666,cloud pod,2026-09-03,6c3a8f7666554d599f70e092b83d70eb
+Qwen/Qwen2.5-32B-Instruct,Qwen/Qwen2.5-32B-Instruct (simulated int8),simulated-quant,65,35,0.538,4,0.3333333333333333,cloud pod,2026-09-03,eae8ce3af0124d41a6d91d3d33eee68c
+Qwen/Qwen2.5-32B,Qwen/Qwen2.5-32B-Instruct,before-after,65,26,0.4,4,1.0,cloud pod,2026-09-03,56ad4fa1dcb84c4cb77fa5d5e7ec576b

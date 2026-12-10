@@ -1,0 +1,40 @@
+{
+ "correction_2026_07_13": {
+  "summary": "Independent-seed control (3 additional models) showed the differential-internal figures from the 10 July card were within run-to-run seed noise; corrected in README. Loss-twin result strengthened.",
+  "models": {
+   "van1001": {
+    "int8_token_flip": 0.00927,
+    "int8_internal_disturbance_abs_dense": 0.5727
+   },
+   "rat1002": {
+    "int8_token_flip": 0.02663,
+    "int8_internal_disturbance_abs_dense": 1.1044
+   },
+   "rat42": {
+    "int8_token_flip": 0.00521,
+    "int8_internal_disturbance_abs_dense": 1.2773
+   },
+   "van42": {
+    "int8_token_flip": 0.02971,
+    "int8_internal_disturbance_abs_dense": 4.1655
+   },
+   "van1002": {
+    "int8_token_flip": 0.01736,
+    "int8_internal_disturbance_abs_dense": 0.9666
+   }
+  },
+  "cross_scan": {
+   "operator_pair_VANa_RATa": 0.00030700843609381644,
+   "seed_pair_VANb_VANc": 0.00032436067352093574,
+   "ratio": 1.057,
+   "both_depth_spread": 0.84
+  },
+  "heldout_bpb_at_30k": {
+   "VAN_seedA": 1.0092,
+   "VAN_seedB": 1.0072,
+   "VAN_seedC": 1.0085,
+   "RAT_seedA": 1.0102,
+   "RAT_seedB": 1.0101
+  }
+ }
+}

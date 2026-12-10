@@ -1,0 +1,72 @@
+[
+ {
+  "dosya": "README.md",
+  "sha256": "2f22f6adb89b478cecd4609c41bbce486bf09d2975e31c2fb76d41ae17fe6bc7",
+  "bayt": 6775
+ },
+ {
+  "dosya": "rational/config.json",
+  "sha256": "9f8b0144796d4dadd5dc2d1219a548c2ccc4fb22d8a54643cae65956162c3f8b",
+  "bayt": 617
+ },
+ {
+  "dosya": "rational/model-step10000.safetensors",
+  "sha256": "c8438fedbe5c88b1cb7634b450d1971d09cb3e0bb7a7d52967e01a09bdde43c4",
+  "bayt": 3715981840
+ },
+ {
+  "dosya": "rational/model-step20000.safetensors",
+  "sha256": "4b9e859c46efa2d999b28704eda02abfa3eb62946d4fb102c74c4f38dee15b20",
+  "bayt": 3715981840
+ },
+ {
+  "dosya": "rational/model-step30000.safetensors",
+  "sha256": "2a94be7f0ddc1522c8b58e24436289f61fec924093857a144aecbd1833ef6de3",
+  "bayt": 3715981840
+ },
+ {
+  "dosya": "reproduce_weight_error.py",
+  "sha256": "5898112fc269deb5ba4469f59484dff2a0232a133b1d3705dc2d497b5fabb172",
+  "bayt": 1895
+ },
+ {
+  "dosya": "vanilla/config.json",
+  "sha256": "8cb69ab4a50b6780bb5d7e8d09ff9dc8a53c94fb9c77925fca9643ee66d7586c",
+  "bayt": 607
+ },
+ {
+  "dosya": "vanilla/model-step10000.safetensors",
+  "sha256": "eedb5ed244a4eca31faacf080a456dbfae0af6640972ce1d4895311b335efdf5",
+  "bayt": 3715981832
+ },
+ {
+  "dosya": "vanilla/model-step20000.safetensors",
+  "sha256": "f8a818ee342f41c8e24ad4dc885ac4be3f06d027d8bf234b78645281a954fc41",
+  "bayt": 3715981832
+ },
+ {
+  "dosya": "vanilla/model-step30000.safetensors",
+  "sha256": "0634772eb254f3be9b9457df4f517283f61d91d2bb83c0f2818c5273d81e3a4e",
+  "bayt": 3715981832
+ },
+ {
+  "dosya": "weight_error.json",
+  "sha256": "f95abea0869c1081ac77b690ebe2131b5e850dff9f5025afdbd2e699c0bc6cc6",
+  "bayt": 118
+ },
+ {
+  "dosya": "xray/portrait-rational-step30000.png",
+  "sha256": "7a47726f732b3a1f44a6430ac34c2df67ce7402b14f90df987c430702158bd73",
+  "bayt": 72067
+ },
+ {
+  "dosya": "xray/portrait-vanilla-step30000.png",
+  "sha256": "917bcfba4d3bbfb4c138b849d47c5a5fb0f3ba6cf3e3da500e6bc5c5e61217f9",
+  "bayt": 65458
+ },
+ {
+  "dosya": "xray_summary.json",
+  "sha256": "274e4628558ffe54edd4956735981568418ef63968a3addf7952804c64cd0921",
+  "bayt": 2454
+ }
+]

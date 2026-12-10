@@ -1,0 +1,114 @@
+{
+  "model_name": "tetracta-van-1b",
+  "model_type": "decoder-only-transformer",
+  "architecture_note": "deliberately vanilla; no proprietary components",
+  "n_params": 936609792,
+  "d_model": 2048,
+  "n_layers": 16,
+  "n_heads": 16,
+  "head_dim": 128,
+  "norm": "RMSNorm (pre-norm)",
+  "position": "RoPE (theta=10000)",
+  "attention": "sdpa-causal",
+  "mlp": "Linear -> GELU -> Linear (4x expansion)",
+  "tied_embeddings": true,
+  "tied_note": "head.weight is tied to emb.weight and omitted from the safetensors files; re-tied on load",
+  "context_length_pretrain": 8192,
+  "context_length_sft": 1024,
+  "vocab_size": 64000,
+  "tokenizer": "sentencepiece (tokenizer.model, 64k)",
+  "special_tokens": {
+    "bos": 1, "eos": 2,
+    "system": 4, "user": 5, "assistant": 6, "end": 7,
+    "tool_call": 13, "tool_result": 14, "thought": 17,
+    "note": "native to the tokenizer; no vocab resize was needed for SFT"
+  },
+  "chat_template": "<s> [<|system|>..<|end|>] (<|user|>..<|end|> <|assistant|>..<|end|>)* <|user|>..<|end|> <|assistant|>",
+  "precision_training": "fp32 master / bf16 autocast",
+
+  "pretraining": {
+    "steps": 315000,
+    "global_batch_tokens": 32768,
+    "total_tokens": 10321920000,
+    "epochs": 1,
+    "data_repetition": false,
+    "corpus_language": "100% English",
+    "lr": 3e-4,
+    "warmup_steps": 2000,
+    "schedule": "cosine-to-315k",
+    "seed": 1,
+    "hardware": "1x NVIDIA H200",
+    "ms_per_step": 678.5,
+    "wall_clock_hours": 64,
+    "final_val_bpc": 3.761,
+    "final_val_ppl_char": 13.56
+  },
+
+  "instruction_tuning": {
+    "examples": 11419,
+    "tokens": 1477833,
+    "learned_token_fraction": 0.611,
+    "epochs": 3,
+    "steps": 2142,
+    "lr": 1e-5,
+    "batch_size": 16,
+    "seq_len": 1024,
+    "schedule": "cosine + 40 warmup",
+    "loss_mask": "assistant/tool generations only",
+    "batching": "length-bucketed",
+    "seconds": 236,
+    "hardware": "1x NVIDIA H200",
+    "language": "English only"
+  },
+
+  "eval": {
+    "metric_note": "bpc = bits per character on a held-out slice never seen in training; PPL = 2^bpc",
+    "base_val_bpc": 3.761,
+    "base_val_ppl_char": 13.56,
+    "sft_xray": {
+      "weight_shift_total_pct": 0.682,
+      "weight_shift_embedding_pct": 5.347,
+      "weight_shift_norms_pct": 0.04,
+      "output_entropy_base": 5.951,
+      "output_entropy_sft": 1.795,
+      "peak_prob_base": 0.279,
+      "peak_prob_sft": 0.730,
+      "plaintext_loss_base": 3.008,
+      "plaintext_loss_sft": 3.3541,
+      "alignment_tax_pct": 11.5
+    },
+    "blind_judge_panel": {
+      "setup": "64 prompts, 8 lanes, 24 independent judges, 192 decisions, blinded pairs",
+      "vs_qwen2_5_1b5_base_pct": 48.4,
+      "vs_qwen2_5_1b5_instruct_pct": 22.6,
+      "vs_qwen2_5_7b_instruct_pct": 15.3,
+      "data_ratio_vs_qwen": "~1750x less training data"
+    },
+    "tool_runtime": {
+      "correct_tool_calls": "4/6",
+      "known_failure": "corrupts digits when copying tool results into the answer"
+    }
+  },
+
+  "files": {
+    "model.safetensors": "instruction-tuned model (use this one)",
+    "van1b_base.safetensors": "raw pre-trained base, bpc 3.7610",
+    "modeling_van.py": "reference implementation + chat template + sampler",
+    "tools.py": "tool runtime (executes the model's tool calls)",
+    "tokenizer.model": "sentencepiece 64k"
+  },
+
+  "sibling_model": {
+    "name": "tetracta-zkas-1B",
+    "relation": "bit-identical pre-training data and byte-identical SFT; different (non-transformer) architecture",
+    "released": "results only, no weights",
+    "url": "https://huggingface.co/tetracta/tetracta-zkas-1b"
+  },
+
+  "links": {
+    "homepage": "https://tetracta.ai",
+    "paper": "https://tetracta.ai",
+    "x": "https://x.com/tetractai"
+  },
+  "license": "apache-2.0"
+}
